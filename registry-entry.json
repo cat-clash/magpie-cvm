@@ -1,6 +1,6 @@
 {
   "package": "magpie-cvm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "腾讯云 CVM AI TENCENT",
   "providers": [
     "cvm"
